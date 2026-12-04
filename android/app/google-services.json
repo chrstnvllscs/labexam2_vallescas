@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "993548021332",
+    "project_id": "labexam2-vallescas",
+    "storage_bucket": "labexam2-vallescas.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:993548021332:android:251b89298ecd85fd9f87c1",
+        "android_client_info": {
+          "package_name": "com.example.labexam2_vallescas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0QB8x5ZXNbFbhVjYL22NQVnzHFF7TIco"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
